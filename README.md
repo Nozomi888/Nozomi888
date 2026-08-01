@@ -8,4 +8,5 @@ I'm focused on enterprise workflows (Salesforce Apex/LWC/Flow), full-stack web a
 
 Outside of tech, you’ll usually find me creating art, jamming to music, or singing.
 
-Let's connect! 
+#### Let's connect!
+[<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://www.linkedin.com/in/pratyasha-mohanty-80358b22a/))
