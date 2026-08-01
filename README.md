@@ -1,4 +1,4 @@
-## Hi there 
+## Hi there 👋
 
 Building at the intersection of enterprise tech, full-stack systems, and machine learning—I'm **Pratyasha**, based in Bhubaneswar, India. 
 
